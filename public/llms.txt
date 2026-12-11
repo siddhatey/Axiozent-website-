@@ -1,0 +1,20 @@
+# AXIOZENT
+
+> AXIOZENT (axiozent.com) — Intelligent Creativity. Limitless Possibilities.
+> A creative technology company uniting AI Production Studio, Digital Solutions, and AI & Automation as three equal divisions.
+
+AXIOZENT helps individuals, brands, businesses, and organisations transform ideas into reality through custom-scoped creative production, digital engineering, and practical automation. We do not publish fixed packages or rigid templates; every project is tailored to client goals.
+
+## Core Divisions (Equal Priority)
+
+- [AI Production Studio](https://axiozent.com/ai-production): AI-powered commercial photography & product visuals (skincare, fashion, electronics, luxury/perfumes, food & beverage, home & furniture), realistic AI human models for photos and video, advertising campaigns, commercial AI videos, personal portraits, creative artwork, animation, music & audio, and image enhancement/restoration in HD, 2K, and 4K.
+- [Digital Solutions](https://axiozent.com/digital-solutions): Website development, e-commerce & online stores, custom web applications, Android & mobile applications, management & analytics dashboards, MVP & prototype development, and technical SEO, AEO & GEO optimisation.
+- [AI & Automation](https://axiozent.com/ai-automation): Custom AI agents, AI customer support assistants, document-grounded knowledge assistants, live voice & screen guidance, Google Workspace automation, WhatsApp Business automation, CRM & lead management, and connected business workflows.
+
+## Company & Editorial Resources
+
+- [Home](https://axiozent.com/): Overview of AXIOZENT, its three equal divisions, values, and 4-stage approach (Discover, Plan, Create, Deliver).
+- [About AXIOZENT](https://axiozent.com/about): Company story, mission, vision, values, and complete Frequently Asked Questions.
+- [Insights](https://axiozent.com/insights): Editorial articles on AI creative direction, SEO/AEO/GEO, business automation, e-commerce, and emerging technology.
+- [Contact AXIOZENT](https://axiozent.com/contact): Direct project enquiry via web form, email (hello@axiozent.com), or WhatsApp.
+- [Full Machine-Readable Knowledge Index](https://axiozent.com/llms-full.txt): Extended reference with detailed service lists and direct FAQ answers.

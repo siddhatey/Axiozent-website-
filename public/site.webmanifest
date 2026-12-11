@@ -1,0 +1,21 @@
+{
+  "name": "AXIOZENT — Creative Technology Company",
+  "short_name": "AXIOZENT",
+  "description": "Creative technology uniting AI Production Studio, Digital Solutions, and AI & Automation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#101E35",
+  "icons": [
+    {
+      "src": "/brand/axiozent-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/brand/axiozent-icon-dark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
