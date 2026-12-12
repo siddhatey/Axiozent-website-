@@ -24,10 +24,10 @@ export function ProjectCtaSection({
           <AmbientCyanBackdrop variant="dark" />
           <div className="relative z-10">
             <img
-              src="/brand/axiozent-icon.svg"
+              src="/assets/aistudio/full-size-logo_92c33ad2.png"
               alt=""
               aria-hidden="true"
-              className="w-8 h-8 mx-auto mb-5 opacity-90"
+              className="w-10 h-10 mx-auto mb-5 object-contain [filter:drop-shadow(0_0_1px_rgba(234,244,250,0.75))_drop-shadow(0_0_12px_rgba(0,200,240,0.4))]"
             />
             <h2 className="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-white max-w-3xl mx-auto">
               {heading}

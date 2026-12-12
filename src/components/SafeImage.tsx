@@ -34,10 +34,10 @@ export function SafeImage({
         aria-label={alt}
       >
         <img
-          src="/brand/axiozent-icon.svg"
+          src="/assets/aistudio/full-size-logo_92c33ad2.png"
           alt=""
           aria-hidden="true"
-          className="w-7 h-7 mb-2.5 opacity-90"
+          className="w-8 h-8 mb-2.5 object-contain opacity-95 dark:[filter:drop-shadow(0_0_1px_rgba(234,244,250,0.7))]"
         />
         <span className="font-display text-sm font-medium text-[#101E35] dark:text-white max-w-[22ch]">
           {fallbackTitle || alt}

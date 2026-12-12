@@ -8,14 +8,14 @@
   "theme_color": "#101E35",
   "icons": [
     {
-      "src": "/brand/axiozent-icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "/assets/aistudio/android-chrome-192x192_5ed8f5a7.png",
+      "sizes": "192x192",
+      "type": "image/png"
     },
     {
-      "src": "/brand/axiozent-icon-dark.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "/assets/aistudio/android-chrome-512x512_be7c0557.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }

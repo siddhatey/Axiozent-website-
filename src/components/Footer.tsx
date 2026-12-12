@@ -18,10 +18,10 @@ export function Footer() {
           </div>
           <div className="flex items-center gap-3">
             <img
-              src="/brand/axiozent-icon.svg"
+              src="/assets/aistudio/full-size-logo_92c33ad2.png"
               alt=""
               aria-hidden="true"
-              className="w-5 h-5 opacity-85"
+              className="w-6 h-6 object-contain opacity-95 dark:[filter:drop-shadow(0_0_1px_rgba(234,244,250,0.7))_drop-shadow(0_0_8px_rgba(0,200,240,0.3))]"
             />
             <p className="font-display text-sm font-medium text-[#101E35] dark:text-[#EAF4FA]">
               {SITE_CONFIG.tagline}

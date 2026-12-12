@@ -166,7 +166,7 @@ export function getRouteSeoMetadata(
                 name: SITE_CONFIG.brandName,
                 logo: {
                   '@type': 'ImageObject',
-                  url: `${origin}/brand/axiozent-icon.svg`,
+                  url: `${origin}/assets/aistudio/full-size-logo_92c33ad2.png`,
                 },
               },
               speakable: buildSpeakableSpec(),
